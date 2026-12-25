@@ -1,4 +1,4 @@
-date,branch,sales_egp,cash_egp,cards_egp,delivery_collections_egp,difference_egp
+date,branch,sales_egp,cash_egp,cards_egp,gateway_collections_egp,difference_egp
 2026-12-01,SAMPLE Branch A,23550,8200,9100,6250,0
 2026-12-02,SAMPLE Branch A,20900,7600,8100,5200,0
 2026-12-03,SAMPLE Branch A,18250,6900,7200,4000,-150
